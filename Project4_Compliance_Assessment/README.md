@@ -1,0 +1,6 @@
+-Quarterly access reviews 
+-Vulnerability and patch management 
+-Incident response  
+-Backup and disaster recovery
+- Findings and remediation tracking
+- NIST CSF 2.0 alignment
