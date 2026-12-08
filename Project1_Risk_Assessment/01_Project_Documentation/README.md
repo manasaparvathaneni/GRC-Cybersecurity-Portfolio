@@ -1,0 +1,1 @@
+This folder contains the cybersecurity risk assessment report documenting the business scenario, assessment scope, methodology, key observations, risk treatment recommendations, and management reporting.
